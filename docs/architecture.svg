@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 458" width="1280" height="458" role="img" aria-labelledby="title desc">
+  <title id="title">How a request moves through AudaCity</title>
+  <desc id="desc">The local coordinator checks access, save state, reservations and capacity. Kai waits because both eligible PCs are busy and Nova lacks Emberfall. SQLite holds leases and revision metadata.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#241925"/><stop offset="1" stop-color="#10101a"/></linearGradient>
+    <linearGradient id="surface" x2="0" y2="1"><stop stop-color="#382734"/><stop offset="1" stop-color="#211b27"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#b7a5c4" opacity=".14"/></pattern>
+    <style>
+      text{font-family:system-ui,sans-serif;fill:#fff6ed;font-size:26px;font-weight:650}
+      .meta{font:600 15px monospace;letter-spacing:2px;fill:#ffc8a9}
+      .sub{font-size:20px;font-weight:400;fill:#cec4d3}
+      .box{fill:#221f2c;stroke:#514656}
+      .wire{fill:none;stroke:#a78787;stroke-width:2}
+    </style>
+  </defs>
+  <rect width="1280" height="458" rx="24" fill="url(#bg)"/>
+  <rect width="1280" height="458" rx="24" fill="url(#grid)"/>
+  <text x="44" y="49" class="meta">01  /  PLAYER</text>
+  <text x="438" y="49" class="meta">02  /  LOCAL COORDINATOR</text>
+  <text x="898" y="49" class="meta">03  /  SIMULATED HOSTS</text>
+  <path d="M338 209H425 M796 209H848V124H898 M848 209V352H898 M848 238H898 M610 292V338" class="wire"/>
+  <path d="M418 202l9 7-9 7" fill="none" stroke="#ffc8a9" stroke-width="3"/>
+  <rect x="44" y="120" width="294" height="178" rx="18" class="box"/>
+  <text x="69" y="167">Kai</text>
+  <text x="69" y="202" class="sub">Requests Emberfall</text>
+  <rect x="69" y="228" width="164" height="44" rx="22" fill="#ffd1b4"/>
+  <text x="151" y="257" text-anchor="middle" style="font-size:19px;fill:#321929">Waiting in queue</text>
+  <rect x="434" y="78" width="362" height="214" rx="18" fill="url(#surface)" stroke="#cb937c"/>
+  <text x="460" y="126">Placement checks</text>
+  <g class="sub"><text x="460" y="171" class="sub">Access and progress</text>
+    <text x="460" y="208" class="sub">Host availability and grants</text>
+    <text x="460" y="245" class="sub">Bookings and upload budget</text></g>
+  <rect x="434" y="338" width="362" height="74" rx="15" class="box"/>
+  <text x="615" y="382" class="sub" text-anchor="middle">SQLite · leases and revisions</text>
+  <g class="box"><rect x="898" y="78" width="338" height="100" rx="16"/><rect x="898" y="192" width="338" height="100" rx="16"/><rect x="898" y="306" width="338" height="106" rx="16"/></g>
+  <g fill="#ffbb93"><circle cx="929" cy="113" r="6"/><circle cx="929" cy="227" r="6"/></g>
+  <circle cx="929" cy="341" r="6" fill="#83e0c7"/>
+  <text x="949" y="122">Studio PC</text><text x="949" y="155" class="sub">Busy · Coastline</text>
+  <text x="949" y="236">Orbit</text><text x="949" y="269" class="sub">Busy · Beyond Atlas</text>
+  <text x="949" y="350">Nova</text><text x="949" y="383" class="sub">Free · no Emberfall</text>
+</svg>
