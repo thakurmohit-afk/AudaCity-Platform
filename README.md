@@ -10,7 +10,7 @@
 
 **AudaCity** is a self-hosted cloud gaming project for people with more than one gaming PC. A player picks a game from one library. AudaCity works out which PC can run it, where the player's progress lives and how much upload capacity the session can use.
 
-**Public preview · v0.1.0-preview.1**
+**[Public preview · v0.1.0-preview.1](https://github.com/thakurmohit-afk/AudaCity-Platform/releases/tag/v0.1.0-preview.1)**
 
 The dashboard, accounts, scheduler and queue run locally. Hosts and sessions are simulated. The separate Windows streaming engine is outside this release. The preview doesn't launch games, stream video, send input or touch real saves.
 

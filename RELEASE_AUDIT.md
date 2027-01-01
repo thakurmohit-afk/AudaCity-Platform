@@ -30,6 +30,12 @@ The desktop lock contains 43 package entries excluding the root. Declared licens
 
 ## Validation record
 
+On 1 January 2027 UTC, [v0.1.0-preview.1](https://github.com/thakurmohit-afk/AudaCity-Platform/releases/tag/v0.1.0-preview.1) was published as a source prerelease at `ecf984f`. The [hosted run](https://github.com/thakurmohit-afk/AudaCity-Platform/actions/runs/53058932083) passed both Windows local-control checks and Android release assembly. The Android build was not distributed. Device pairing, biometrics and gameplay remain unverified.
+
+- The released root contains 48 files. Reviewed all paths and reachable blobs, the author and committer no-reply addresses, the npm registry and integrity fields, and all five PNGs. The only email-shaped match in the export was a seven-byte sequence in compressed image data. No actionable secret, private IPv4 address, personal path or critical issue was identified within scope.
+- The final local clone passed installation from the lock, 27 Python tests, TypeScript and bundling, and the Showcase and Setup scenarios in Edge. Chrome also passed in the release checkout.
+- Anonymous reads of the README, license and four linked product visuals succeeded. The public visual and license bytes matched the local files. GitHub recognized Apache-2.0. Private vulnerability reporting was enabled and verified.
+
 - Windows x64, CPython 3.13.11, Node 24.12.0 and npm 11.6.2. The wider development checkout passed 33 isolation/coordinator tests and three separate portal checks. Portal and legacy integration tests are outside this repository.
 - A clean local clone of the initial candidate passed 27 preview checks, npm installation, TypeScript checking, bundling and browser scenarios. A direct loopback check returned HTTP 200 for the page and JavaScript.
 - The release export was rebuilt with `npm ci --ignore-scripts --no-audit --no-fund` and `npm run build` in `apps/host-desktop`. The 27 Python checks passed after trimming the old entry point and strengthening asset checks. `npm audit` reported zero known issues at review time. Reproduce the tests from the [README](README.md).
